@@ -1,0 +1,91 @@
+﻿@{
+    ViewData["Title"] = "Upload Supporting Documents";
+}
+
+<h2 class="fw-bold text-primary mb-4">Upload Supporting Documents</h2>
+<p class="lead text-muted">Please upload any required supporting documents for your claim here. Accepted formats include PDF, JPG, PNG.</p>
+
+<div class="card shadow-sm mt-4">
+    <div class="card-body">
+        <form>
+            <div class="mb-3">
+                <label for="claimIDSelect" class="form-label">Select Claim to Upload For</label>
+                <select class="form-select" id="claimIDSelect" disabled>
+                    <option selected>Select a pending or returned claim...</option>
+                    <option value="CMCS-001">CMCS-001 (March 2025 - Pending Docs)</option>
+                    <option value="CMCS-003">CMCS-003 (February 2025 - Returned for Payslip)</option>
+                    <option value="CMCS-005">CMCS-005 (April 2025 - Pending)</option>
+                </select>
+                <div class="form-text">Documents must be linked to an existing claim.</div>
+            </div>
+
+            <div class="mb-3">
+                <label for="documentTypeSelect" class="form-label">Document Type</label>
+                <select class="form-select" id="documentTypeSelect" disabled>
+                    <option selected>Select document type</option>
+                    <option value="payslip">Proof of Work (e.g., Attendance Register)</option>
+                    <option value="ID">Proof of Identity</option>
+                    <option value="contract">Contract Agreement</option>
+                    <option value="other">Other Supporting Document</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="formFile" class="form-label">Choose File to Upload</label>
+                <input class="form-control" type="file" id="formFile" disabled>
+                <div class="form-text">Max file size: 5MB. Allowed formats: PDF, JPG, PNG.</div>
+            </div>
+
+            <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-4">
+                <button type="submit" class="btn btn-primary btn-lg" disabled>
+                    <i class="bi bi-cloud-arrow-up me-2"></i> Upload Document (Prototype)
+                </button>
+                <button type="reset" class="btn btn-outline-secondary btn-lg" disabled>
+                    <i class="bi bi-x-circle me-2"></i> Cancel
+                </button>
+            </div>
+            <div class="alert alert-info mt-3" role="alert">
+                <i class="bi bi-info-circle me-2"></i> This is a prototype page. No actual file uploads will occur.
+            </div>
+        </form>
+
+        <h5 class="mt-5 mb-3 text-primary">Previously Uploaded Documents (CMCS-001)</h5>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead>
+                    <tr>
+                        <th scope="col">Document Name</th>
+                        <th scope="col">Type</th>
+                        <th scope="col">Upload Date</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>AttendanceRegister_March2025.pdf</td>
+                        <td>Proof of Work</td>
+                        <td>2025-03-30</td>
+                        <td><span class="badge bg-success">Approved</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-secondary" disabled><i class="bi bi-download"></i> View</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Contract_Johnson_2025.pdf</td>
+                        <td>Contract Agreement</td>
+                        <td>2025-01-15</td>
+                        <td><span class="badge bg-success">Approved</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-secondary" disabled><i class="bi bi-download"></i> View</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+}

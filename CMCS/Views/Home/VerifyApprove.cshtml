@@ -1,0 +1,104 @@
+﻿@{
+    ViewData["Title"] = "Verify & Approve Claims";
+}
+
+<h2 class="fw-bold text-primary mb-4">Verify & Approve Claims</h2>
+<p class="lead text-muted">As a Programme Coordinator or Academic Manager, you can review and manage submitted claims here.</p>
+
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="card text-white bg-info mb-3 shadow-sm">
+            <div class="card-header">Claims Overview</div>
+            <div class="card-body">
+                <h5 class="card-title">25 Pending Claims</h5>
+                <p class="card-text">Total claims awaiting your action.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-success mb-3 shadow-sm">
+            <div class="card-header">Approved Claims</div>
+            <div class="card-body">
+                <h5 class="card-title">120 Approved Claims</h5>
+                <p class="card-text">Claims successfully processed this month.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card text-white bg-warning mb-3 shadow-sm">
+            <div class="card-header">Rejected/Returned Claims</div>
+            <div class="card-body">
+                <h5 class="card-title">5 Claims Returned</h5>
+                <p class="card-text">Claims needing lecturer revision.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card shadow-sm mt-4">
+    <div class="card-header bg-primary text-white fw-bold">
+        Pending Claims for Review
+    </div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-hover table-striped">
+                <thead>
+                    <tr>
+                        <th scope="col">Claim ID</th>
+                        <th scope="col">Lecturer Name</th>
+                        <th scope="col">Month/Year</th>
+                        <th scope="col">Amount (R)</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CMCS-001</td>
+                        <td>Alice Johnson</td>
+                        <td>March 2025</td>
+                        <td>28,500.00</td>
+                        <td><span class="badge bg-warning text-dark">Pending Review</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-info me-1" disabled><i class="bi bi-eye"></i> View</button>
+                            <button class="btn btn-sm btn-outline-success me-1" disabled><i class="bi bi-check-circle"></i> Approve</button>
+                            <button class="btn btn-sm btn-outline-danger" disabled><i class="bi bi-x-circle"></i> Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>CMCS-002</td>
+                        <td>Bob Williams</td>
+                        <td>March 2025</td>
+                        <td>31,200.00</td>
+                        <td><span class="badge bg-warning text-dark">Pending Review</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-info me-1" disabled><i class="bi bi-eye"></i> View</button>
+                            <button class="btn btn-sm btn-outline-success me-1" disabled><i class="bi bi-check-circle"></i> Approve</button>
+                            <button class="btn btn-sm btn-outline-danger" disabled><i class="bi bi-x-circle"></i> Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>CMCS-003</td>
+                        <td>Charlie Brown</td>
+                        <td>February 2025</td>
+                        <td>25,000.00</td>
+                        <td><span class="badge bg-warning text-dark">Pending Review</span></td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-info me-1" disabled><i class="bi bi-eye"></i> View</button>
+                            <button class="btn btn-sm btn-outline-success me-1" disabled><i class="bi bi-check-circle"></i> Approve</button>
+                            <button class="btn btn-sm btn-outline-danger" disabled><i class="bi bi-x-circle"></i> Reject</button>
+                        </td>
+                    </tr>
+                    <!-- More claims would be listed here -->
+                </tbody>
+            </table>
+        </div>
+        <div class="alert alert-info mt-3" role="alert">
+            <i class="bi bi-info-circle me-2"></i> This is a prototype page. Action buttons are disabled.
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+}

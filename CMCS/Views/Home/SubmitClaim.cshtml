@@ -1,0 +1,85 @@
+﻿@{
+    ViewData["Title"] = "Submit Claim";
+}
+
+<h2 class="fw-bold text-primary mb-4">Submit Your Monthly Claim</h2>
+<p class="lead text-muted">Please fill in the details below to submit your monthly claim. All fields are required for submission.</p>
+
+<div class="card shadow-sm mt-4">
+    <div class="card-body">
+        <form>
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label for="lecturerName" class="form-label">Lecturer Name</label>
+                    <input type="text" class="form-control" id="lecturerName" placeholder="e.g., John Doe" disabled>
+                </div>
+                <div class="col-md-6">
+                    <label for="lecturerID" class="form-label">Lecturer ID</label>
+                    <input type="text" class="form-control" id="lecturerID" placeholder="e.g., L12345" disabled>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-4">
+                    <label for="monthSelect" class="form-label">Claim Month</label>
+                    <select class="form-select" id="monthSelect" disabled>
+                        <option selected>Select Month</option>
+                        <option value="1">January</option>
+                        <option value="2">February</option>
+                        <option value="3">March</option>
+                        <option value="4">April</option>
+                        <option value="5">May</option>
+                        <option value="6">June</option>
+                        <option value="7">July</option>
+                        <option value="8">August</option>
+                        <option value="9">September</option>
+                        <option value="10">October</option>
+                        <option value="11">November</option>
+                        <option value="12">December</option>
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <label for="yearInput" class="form-label">Claim Year</label>
+                    <input type="number" class="form-control" id="yearInput" value="2025" disabled>
+                </div>
+                <div class="col-md-4">
+                    <label for="totalHours" class="form-label">Total Hours Worked</label>
+                    <input type="number" class="form-control" id="totalHours" placeholder="e.g., 120" disabled>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label for="hourlyRate" class="form-label">Hourly Rate (R)</label>
+                    <input type="number" class="form-control" id="hourlyRate" placeholder="e.g., 250.00" disabled>
+                </div>
+                <div class="col-md-6">
+                    <label for="calculatedAmount" class="form-label">Calculated Claim Amount (R)</label>
+                    <input type="text" class="form-control" id="calculatedAmount" value="R 30,000.00 (Prototype)" disabled>
+                    <div class="form-text">This field is calculated automatically.</div>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="claimDescription" class="form-label">Claim Description / Notes</label>
+                <textarea class="form-control" id="claimDescription" rows="4" placeholder="Briefly describe the claim period and activities..." disabled></textarea>
+            </div>
+
+            <div class="d-grid gap-2 d-md-flex justify-content-md-end mt-4">
+                <button type="submit" class="btn btn-primary btn-lg" disabled>
+                    <i class="bi bi-send me-2"></i> Submit Claim (Prototype)
+                </button>
+                <button type="reset" class="btn btn-outline-secondary btn-lg" disabled>
+                    <i class="bi bi-x-circle me-2"></i> Reset Form
+                </button>
+            </div>
+            <div class="alert alert-info mt-3" role="alert">
+                <i class="bi bi-info-circle me-2"></i> This is a prototype page. No actual claim submission or data processing will occur.
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+}
